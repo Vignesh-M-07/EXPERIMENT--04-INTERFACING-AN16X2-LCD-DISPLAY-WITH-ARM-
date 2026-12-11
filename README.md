@@ -304,7 +304,8 @@ void assert_failed(uint8_t *file, uint32_t line)
  
 ## CIRCUIT DIAGRAM (EXPORT THE GRAPHICS TO PDF AND ADD THE SCREEN SHOT HERE): 
 
-<img width="1080" height="637" alt="image" src="https://github.com/user-attachments/assets/d1fe9a12-ab25-4537-be2c-be6044cfd832" />
+<img width="816" height="641" alt="image" src="https://github.com/user-attachments/assets/fb759796-c728-493a-9980-b2765c641bcd" />
+
 
 
  
