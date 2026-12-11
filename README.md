@@ -297,11 +297,15 @@ void assert_failed(uint8_t *file, uint32_t line)
 
 
 ## Output screen shots of proteus  :
-<img width="1362" height="731" alt="image" src="https://github.com/user-attachments/assets/159694ee-587e-4290-bb5f-1b355ecb7978" />
+
+<img width="1202" height="637" alt="image" src="https://github.com/user-attachments/assets/884ceca3-7de3-46c1-8bad-e7eca199420b" />
+
 
  
 ## CIRCUIT DIAGRAM (EXPORT THE GRAPHICS TO PDF AND ADD THE SCREEN SHOT HERE): 
-<img width="3031" height="2131" alt="exp4" src="https://github.com/user-attachments/assets/efcb8b54-5bb0-4419-95e0-11fde94cc997" />
+
+<img width="1080" height="637" alt="image" src="https://github.com/user-attachments/assets/d1fe9a12-ab25-4537-be2c-be6044cfd832" />
+
 
  
 ## Result :
